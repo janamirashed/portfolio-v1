@@ -1,4 +1,3 @@
-/* ===== GLOBAL STYLES ===== */
 * {
     margin: 0;
     padding: 0;
@@ -19,7 +18,6 @@ body {
     display: none !important;
 }
 
-/* ===== CONTAINERS ===== */
 .container {
     position: relative;
     width: 100%;
@@ -29,7 +27,6 @@ body {
     align-items: center;
 }
 
-/* ===== CLOSED BOOK (LANDING) ===== */
 #closed-book {
     animation: fadeIn 1s ease-in;
 }
@@ -51,14 +48,13 @@ body {
     filter: drop-shadow(15px 15px 25px rgba(0, 0, 0, 0.3));
 }
 
-/* ===== OPEN BOOK ===== */
 #open-book {
     animation: bookOpen 1s ease-out;
 }
 
 .page-display {
-    max-width: 95%;  /* Changed from 90% */
-    max-height: 95vh;  /* Changed from 85vh */
+    max-width: 95%;
+    max-height: 95vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -68,7 +64,7 @@ body {
 .page-display img {
     width: 100%;
     height: auto;
-    max-height: 95vh;  /* Changed from 85vh */
+    max-height: 95vh;
     object-fit: contain;
     filter: drop-shadow(10px 10px 20px rgba(0, 0, 0, 0.2));
     transition: opacity 0.3s ease;
@@ -78,7 +74,6 @@ body {
     filter: drop-shadow(12px 12px 25px rgba(0, 0, 0, 0.3));
 }
 
-/* ===== ANIMATIONS ===== */
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -119,7 +114,6 @@ body {
     }
 }
 
-/* ===== RESPONSIVE ===== */
 @media (max-width: 768px) {
     .page-display {
         max-width: 98%;
