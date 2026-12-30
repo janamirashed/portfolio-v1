@@ -46,6 +46,8 @@ body {
     width: 100%;
     height: auto;
     filter: drop-shadow(15px 15px 25px rgba(0, 0, 0, 0.3));
+    user-select: none;
+    -webkit-user-drag: none;
 }
 
 #open-book {
@@ -68,6 +70,8 @@ body {
     object-fit: contain;
     filter: drop-shadow(10px 10px 20px rgba(0, 0, 0, 0.2));
     transition: opacity 0.3s ease;
+    user-select: none;
+    -webkit-user-drag: none;
 }
 
 .page-display:hover img {
